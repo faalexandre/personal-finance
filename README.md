@@ -11,14 +11,16 @@ Aplicação web responsiva para registar despesas pessoais e acompanhar o orçam
 - Definição do orçamento mensal.
 - Persistência das despesas e do orçamento no `localStorage` do navegador.
 
-## Tecnologias
+## Frameworks utilizadas
 
-- React 19 e TypeScript
-- Vite 8
+- React 19
 - React Router 7
+- Vite 8
+- Tailwind CSS 4
+- daisyUI 5
+- Recharts 3
 - Context API
-- Recharts
-- Tailwind CSS 4 e daisyUI 5
+- TypeScript 6
 
 ## Requisitos
 

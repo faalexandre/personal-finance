@@ -1,0 +1,61 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-vermilion-50: #fff6ec;
+  --color-vermilion-100: #ffead3;
+  --color-vermilion-200: #ffd1a5;
+  --color-vermilion-300: #ffb16d;
+  --color-vermilion-400: #ff8432;
+  --color-vermilion-500: #ff630a;
+  --color-vermilion-600: #ff4b00;
+  --color-vermilion-700: #cc3302;
+  --color-vermilion-800: #a1290b;
+  --color-canvas: #fffaf5;
+}
+
+:root {
+  color-scheme: light;
+  accent-color: var(--color-vermilion-600);
+}
+
+::selection {
+  background: var(--color-vermilion-200);
+  color: #451800;
+}
+
+.dashboard-panel {
+  border: 1px solid var(--color-vermilion-100);
+  border-radius: 1.5rem;
+  box-shadow: 0 14px 36px -30px rgb(69 24 0 / 40%);
+}
+
+@keyframes dashboard-progress-fill {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(var(--progress-scale));
+  }
+}
+
+@keyframes dashboard-category-rise {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .dashboard-progress-fill {
+    animation: dashboard-progress-fill 700ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+
+  .dashboard-category-bars .recharts-bar-rectangle {
+    transform-box: fill-box;
+    transform-origin: center bottom;
+    animation: dashboard-category-rise 850ms cubic-bezier(0.16, 1, 0.3, 1) 100ms both;
+  }
+}
